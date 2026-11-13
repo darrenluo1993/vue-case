@@ -28,15 +28,15 @@ export default {
   data() {
     return {
       items: [
-        { id: 1, name: 'Apple', quantity: 10 },
-        { id: 2, name: 'Banana', quantity: 5 },
-        { id: 3, name: 'Orange', quantity: 8 },
+        { id: 1, name: "Apple", quantity: 10 },
+        { id: 2, name: "Banana", quantity: 5 },
+        { id: 3, name: "Orange", quantity: 8 },
       ],
       nextId: 4,
       myObject: {
-        title: 'How to do lists in Vue',
-        author: 'Jane Doe',
-        publishedAt: '2016-04-10',
+        title: "How to do lists in Vue",
+        author: "Jane Doe",
+        publishedAt: "2016-04-10",
       },
     }
   },
@@ -52,7 +52,7 @@ export default {
 }
 </script>
 
-<style>
+<style scoped>
 div.container {
   text-align: center;
   margin-top: 50px;

@@ -112,7 +112,7 @@ import HelloWorld from "./components/HelloWorld.vue"
         </el-sub-menu>
         <el-sub-menu index="2">
           <template #title>
-            <span>Vue Router Case</span>
+            <span>Dynamic Router Case</span>
           </template>
           <el-menu-item index="/User/Darren Luo">
             <span>DynamicRouterWithParams Case 1</span>
@@ -126,15 +126,30 @@ import HelloWorld from "./components/HelloWorld.vue"
           <el-menu-item index="/Chapter/one1/two2/three3">
             <span>DynamicRouterWithParams Case 4</span>
           </el-menu-item>
+        </el-sub-menu>
+        <el-sub-menu index="3">
+          <template #title>
+            <span>Nested Router Case</span>
+          </template>
           <el-menu-item index="/User/lisi/posts/159753">
             <span>NestedRouterWithParams Case 1</span>
           </el-menu-item>
           <el-menu-item index="/User/lisi/profile/male">
             <span>NestedRouterWithParams Case 2</span>
           </el-menu-item>
+        </el-sub-menu>
+        <el-sub-menu index="4">
+          <template #title>
+            <span>Named View Case</span>
+          </template>
           <el-menu-item index="/main-page">
             <span>NamedView Case 1</span>
           </el-menu-item>
+        </el-sub-menu>
+        <el-sub-menu index="5">
+          <template #title>
+            <span>Router Redirect Case</span>
+          </template>
           <el-menu-item index="/home">
             <span>RouterRedirect Case 1</span>
           </el-menu-item>
@@ -147,6 +162,11 @@ import HelloWorld from "./components/HelloWorld.vue"
           <el-menu-item index="/userinfo1/Zhao Liu">
             <span>RouterRedirect Case 4</span>
           </el-menu-item>
+        </el-sub-menu>
+        <el-sub-menu index="6">
+          <template #title>
+            <span>Router Alias Case</span>
+          </template>
           <el-menu-item index="/book/id/159465/name/C语言编程入门?price=78.00">
             <span>RouterAlias Case 1</span>
           </el-menu-item>

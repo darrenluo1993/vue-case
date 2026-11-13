@@ -1,6 +1,6 @@
 <script>
 export default {
-  name: 'KeyAttrTransition',
+  name: "KeyAttrTransition",
   data() {
     return {
       count: 1,
@@ -24,7 +24,7 @@ export default {
   </Transition>
 </template>
 
-<style>
+<style scoped>
 span {
   color: red;
   font-size: 5rem;
