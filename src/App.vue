@@ -180,6 +180,37 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>RouterAlias Case 4</span>
           </el-menu-item>
         </el-sub-menu>
+        <el-sub-menu index="7">
+          <template #title>
+            <span>Router Props Case</span>
+          </template>
+          <el-menu-item index="/RouterProps/1001/Java/75.00">
+            <span>RouterProps Case 1</span>
+          </el-menu-item>
+          <el-menu-item index="/RouterProps1/1002/Python/56.00">
+            <span>RouterProps Case 2</span>
+          </el-menu-item>
+          <el-menu-item index="/RouterProps2">
+            <span>RouterProps Case 3</span>
+          </el-menu-item>
+          <el-menu-item index="/RouterProps3?id=1003&name=CPP&price=40.00">
+            <span>RouterProps Case 4</span>
+          </el-menu-item>
+          <el-menu-item index="/NamedViewRouterProps/1004/C/56.00">
+            <span>NamedViewRouterProps Case 1</span>
+          </el-menu-item>
+        </el-sub-menu>
+        <el-sub-menu index="8">
+          <template #title>
+            <span>Navigation Guards Case</span>
+          </template>
+          <el-menu-item index="/login">
+            <span>Login</span>
+          </el-menu-item>
+          <el-menu-item index="/loginSuccess">
+            <span>Login Success</span>
+          </el-menu-item>
+        </el-sub-menu>
       </el-menu>
     </div>
   </header>
