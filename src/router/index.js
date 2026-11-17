@@ -1,4 +1,5 @@
 import { inject } from "vue"
+import { ElMessage } from "element-plus"
 import { createRouter, createWebHistory } from "vue-router"
 import { useUserStore } from "@/stores/user.js"
 // 路由列表
@@ -43,7 +44,7 @@ router.beforeResolve((to, from, next) => {
   const title = inject("title")
   console.info(title)
   if (to.path === "/login" && to.query.redirect) {
-    alert("You are not logged in, please login to continue.")
+    ElMessage.warning("You are not logged in, please login to continue.")
   }
   next()
 })

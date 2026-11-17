@@ -1,3 +1,5 @@
+import { ElMessage } from "element-plus"
+
 import Login from "@/views/NavigationGuards/Login.vue"
 import LoginSuccess from "@/views/NavigationGuards/LoginSuccess.vue"
 
@@ -16,7 +18,11 @@ export default [
     // 例如，从 /users/2 进入到 /users/3 或者从 /users/2#info 进入到 /users/2#projects。
     // 它们只有在 从一个不同的 路由导航时，才会被触发。
     beforeEnter: (to, from, next) => {
-      alert("Go to Login.")
+      ElMessage({
+        showClose: true,
+        message: "Go to Login.",
+        type: "success",
+      })
       next()
     },
   },
@@ -33,7 +39,11 @@ export default [
     name: "OrderList",
     component: OrderList,
     beforeEnter: (to, from, next) => {
-      alert("Go to OrderList.")
+      ElMessage({
+        showClose: true,
+        message: "Go to OrderList.",
+        type: "success",
+      })
       next()
     },
     children: [
@@ -43,7 +53,11 @@ export default [
         props: true,
         component: OrderDetails,
         beforeEnter: (to, from, next) => {
-          alert("Go to OrderDetails.")
+          ElMessage({
+            showClose: true,
+            message: "Go to OrderDetails.",
+            type: "success",
+          })
           next()
         },
       },
@@ -53,7 +67,11 @@ export default [
         props: true,
         component: OrderEdit,
         beforeEnter: (to, from, next) => {
-          alert("Go to OrderEdit.")
+          ElMessage({
+            showClose: true,
+            message: "Go to OrderEdit.",
+            type: "success",
+          })
           next()
         },
       },
@@ -63,7 +81,11 @@ export default [
         props: true,
         component: OrderDelete,
         beforeEnter: (to, from, next) => {
-          alert("Go to OrderDelete.")
+          ElMessage({
+            showClose: true,
+            message: "Go to OrderDelete.",
+            type: "success",
+          })
           next()
         },
       },
