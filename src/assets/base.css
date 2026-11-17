@@ -40,7 +40,9 @@
   --el-font-size-base: 16px;
   --el-menu-item-height: 30px;
   --el-color-primary: hsla(160, 100%, 37%, 1);
+  --el-color-primary-light-3: hsla(160, 100%, 37%, 0.8);
   --el-text-color-primary: hsla(160, 100%, 37%, 1);
+  --el-color-primary-light-7: hsla(160, 100%, 37%, 0.4);
   --el-color-primary-light-9: hsla(160, 100%, 37%, 0.2);
 }
 

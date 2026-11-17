@@ -20,7 +20,7 @@ export default [
     beforeEnter: (to, from, next) => {
       ElMessage({
         showClose: true,
-        message: "Go to Login.",
+        message: "beforeEnter: Go to Login.",
         type: "success",
       })
       next()
@@ -41,7 +41,7 @@ export default [
     beforeEnter: (to, from, next) => {
       ElMessage({
         showClose: true,
-        message: "Go to OrderList.",
+        message: "beforeEnter: Go to OrderList.",
         type: "success",
       })
       next()
@@ -55,7 +55,7 @@ export default [
         beforeEnter: (to, from, next) => {
           ElMessage({
             showClose: true,
-            message: "Go to OrderDetails.",
+            message: "beforeEnter: Go to OrderDetails.",
             type: "success",
           })
           next()
@@ -69,7 +69,7 @@ export default [
         beforeEnter: (to, from, next) => {
           ElMessage({
             showClose: true,
-            message: "Go to OrderEdit.",
+            message: "beforeEnter: Go to OrderEdit.",
             type: "success",
           })
           next()
@@ -83,7 +83,7 @@ export default [
         beforeEnter: (to, from, next) => {
           ElMessage({
             showClose: true,
-            message: "Go to OrderDelete.",
+            message: "beforeEnter: Go to OrderDelete.",
             type: "success",
           })
           next()
