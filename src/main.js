@@ -16,6 +16,7 @@ app.use(router)
 app.use(ElementPlus)
 // 应用层Provide
 app.provide("hello", "Hello VueJS!")
+app.provide("title", "This is a VueJS app!")
 
 // 将自定义指令全局注册到应用层级
 app.directive("focus", {

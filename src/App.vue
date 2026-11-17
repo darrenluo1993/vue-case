@@ -210,6 +210,18 @@ import HelloWorld from "./components/HelloWorld.vue"
           <el-menu-item index="/loginSuccess">
             <span>Login Success</span>
           </el-menu-item>
+          <el-menu-item index="/orderList">
+            <span>Order List</span>
+          </el-menu-item>
+          <el-menu-item index="/orderList/orderDetails/1005">
+            <span>Order Details</span>
+          </el-menu-item>
+          <el-menu-item index="/orderList/orderEdit/1006">
+            <span>Order Edit</span>
+          </el-menu-item>
+          <el-menu-item index="/orderList/orderDelete/1007">
+            <span>Order Delete</span>
+          </el-menu-item>
         </el-sub-menu>
       </el-menu>
     </div>

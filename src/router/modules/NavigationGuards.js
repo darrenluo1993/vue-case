@@ -1,11 +1,24 @@
 import Login from "@/views/NavigationGuards/Login.vue"
 import LoginSuccess from "@/views/NavigationGuards/LoginSuccess.vue"
 
+import OrderList from "@/views/NavigationGuards/OrderList.vue"
+import OrderDetails from "@/views/NavigationGuards/OrderDetails.vue"
+import OrderEdit from "@/views/NavigationGuards/OrderEdit.vue"
+import OrderDelete from "@/views/NavigationGuards/OrderDelete.vue"
+
 export default [
   {
     path: "/login",
     name: "Login",
     component: Login,
+    // 路由独享的守卫
+    // beforeEnter 守卫 只在进入路由时触发，不会在 params、query 或 hash 改变时触发。
+    // 例如，从 /users/2 进入到 /users/3 或者从 /users/2#info 进入到 /users/2#projects。
+    // 它们只有在 从一个不同的 路由导航时，才会被触发。
+    beforeEnter: (to, from, next) => {
+      alert("Go to Login.")
+      next()
+    },
   },
   {
     path: "/loginSuccess",
@@ -14,5 +27,46 @@ export default [
     meta: {
       requireAuth: true,
     },
+  },
+  {
+    path: "/orderList",
+    name: "OrderList",
+    component: OrderList,
+    beforeEnter: (to, from, next) => {
+      alert("Go to OrderList.")
+      next()
+    },
+    children: [
+      {
+        path: "orderDetails/:orderId",
+        name: "OrderDetails",
+        props: true,
+        component: OrderDetails,
+        beforeEnter: (to, from, next) => {
+          alert("Go to OrderDetails.")
+          next()
+        },
+      },
+      {
+        path: "orderEdit/:orderId",
+        name: "OrderEdit",
+        props: true,
+        component: OrderEdit,
+        beforeEnter: (to, from, next) => {
+          alert("Go to OrderEdit.")
+          next()
+        },
+      },
+      {
+        path: "orderDelete/:orderId",
+        name: "OrderDelete",
+        props: true,
+        component: OrderDelete,
+        beforeEnter: (to, from, next) => {
+          alert("Go to OrderDelete.")
+          next()
+        },
+      },
+    ],
   },
 ]

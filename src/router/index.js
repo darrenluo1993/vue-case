@@ -1,3 +1,4 @@
+import { inject } from "vue"
 import { createRouter, createWebHistory } from "vue-router"
 import { useUserStore } from "@/stores/user.js"
 // 路由列表
@@ -21,6 +22,10 @@ const router = createRouter({
 
 router.beforeEach((to, from, next) => {
   debugger
+  // 从 Vue 3.3 开始，你可以在导航守卫内使用 inject() 方法。
+  // 在 app.provide() 中提供的所有内容都可以在 router.beforeEach()、router.beforeResolve()、router.afterEach() 内获取到。
+  const title = inject("title")
+  console.info(title)
   const userStore = useUserStore()
   if (to.meta.requireAuth && !userStore.isLoggedIn) {
     console.info("not logged in.")
@@ -28,6 +33,32 @@ router.beforeEach((to, from, next) => {
     return
   }
   next()
+})
+
+// router.beforeResolve 是获取数据或执行任何其他操作（如果用户无法进入页面时你希望避免执行的操作）的理想位置。
+router.beforeResolve((to, from, next) => {
+  debugger
+  // 从 Vue 3.3 开始，你可以在导航守卫内使用 inject() 方法。
+  // 在 app.provide() 中提供的所有内容都可以在 router.beforeEach()、router.beforeResolve()、router.afterEach() 内获取到。
+  const title = inject("title")
+  console.info(title)
+  if (to.path === "/login" && to.query.redirect) {
+    alert("You are not logged in, please login to continue.")
+  }
+  next()
+})
+
+// router.afterEach 对于分析、更改页面标题、声明页面等辅助功能以及许多其他事情都很有用。
+// 在 app.provide() 中提供的所有内容都可以在 router.beforeEach()、router.beforeResolve()、router.afterEach() 内获取到。
+router.afterEach((to, from, failure) => {
+  debugger
+  // 从 Vue 3.3 开始，你可以在导航守卫内使用 inject() 方法。
+  const title = inject("title")
+  console.info(title)
+  console.info("router.afterEach")
+  console.info(to)
+  console.info(from)
+  console.info(failure)
 })
 
 export default router
