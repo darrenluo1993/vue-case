@@ -31,13 +31,16 @@ export default [
     name: "LoginSuccess",
     component: LoginSuccess,
     meta: {
-      requireAuth: true,
+      requiresAuth: true,
     },
   },
   {
     path: "/orderList",
     name: "OrderList",
     component: OrderList,
+    meta: {
+      requiresAuth: true, // 会生效于子路由
+    },
     beforeEnter: (to, from, next) => {
       ElMessage({
         showClose: true,
@@ -52,6 +55,9 @@ export default [
         name: "OrderDetails",
         props: true,
         component: OrderDetails,
+        meta: {
+          requiresAuth: true, // 父路由设置了 requiresAuth: true，所以这里实际可以不设置
+        },
         beforeEnter: (to, from, next) => {
           ElMessage({
             showClose: true,
@@ -66,6 +72,9 @@ export default [
         name: "OrderEdit",
         props: true,
         component: OrderEdit,
+        meta: {
+          requiresAuth: true, // 父路由设置了 requiresAuth: true，所以这里实际可以不设置
+        },
         beforeEnter: (to, from, next) => {
           ElMessage({
             showClose: true,
@@ -80,6 +89,9 @@ export default [
         name: "OrderDelete",
         props: true,
         component: OrderDelete,
+        meta: {
+          requiresAuth: true, // 父路由设置了 requiresAuth: true，所以这里实际可以不设置
+        },
         beforeEnter: (to, from, next) => {
           ElMessage({
             showClose: true,

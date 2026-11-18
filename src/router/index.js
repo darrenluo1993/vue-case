@@ -28,7 +28,7 @@ router.beforeEach((to, from, next) => {
   const title = inject("title")
   console.info(title)
   const userStore = useUserStore()
-  if (to.meta.requireAuth && !userStore.isLoggedIn) {
+  if (to.meta.requiresAuth && !userStore.isLoggedIn) {
     console.info("not logged in.")
     next({ path: "/login", query: { redirect: to.fullPath } })
     return
