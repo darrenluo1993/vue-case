@@ -1,5 +1,7 @@
 <script setup>
 import { RouterLink, RouterView } from "vue-router"
+import { ElMenu, ElMenuItem, ElSubMenu } from "element-plus"
+
 import HelloWorld from "./components/HelloWorld.vue"
 </script>
 
@@ -221,6 +223,23 @@ import HelloWorld from "./components/HelloWorld.vue"
           </el-menu-item>
           <el-menu-item index="/orderList/orderDelete/1007">
             <span>Order Delete</span>
+          </el-menu-item>
+        </el-sub-menu>
+        <el-sub-menu index="9">
+          <template #title>
+            <span>Data Fetch Case</span>
+          </template>
+          <el-menu-item index="/dataFetchCAPI/1">
+            <span>DataFetch Case 1</span>
+          </el-menu-item>
+          <el-menu-item :index="{ name: 'DataFetchCAPI1', params: { id: 2 } }">
+            <span>DataFetch Case 2</span>
+          </el-menu-item>
+          <el-menu-item index="/dataFetchOAPI/3">
+            <span>DataFetch Case 3</span>
+          </el-menu-item>
+          <el-menu-item index="/dataFetchOAPI1/4">
+            <span>DataFetch Case 4</span>
           </el-menu-item>
         </el-sub-menu>
       </el-menu>
