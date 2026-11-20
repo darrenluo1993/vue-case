@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": "^20.19.0 || >=22.12.0"
+    "node": "^22.18.0 || >=24.12.0"
   },
   "scripts": {
     "dev": "vite",
@@ -15,19 +15,20 @@
   },
   "dependencies": {
     "animate.css": "^4.1.1",
-    "element-plus": "^2.11.7",
-    "gsap": "^3.14.2",
-    "pinia": "^3.0.3",
-    "vue": "^3.5.22",
-    "vue-router": "^4.6.4"
+    "element-plus": "^2.14.8",
+    "gsap": "^3.15.1",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.45",
+    "vue-router": "^5.5.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.1",
-    "@vue/test-utils": "^2.4.6",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "@vue/test-utils": "^2.6.0",
+    "@vue/devtools-api": "^8.2.1",
     "jsdom": "^27.0.1",
-    "prettier": "3.6.2",
-    "vite": "^7.1.11",
-    "vite-plugin-vue-devtools": "^8.0.3",
+    "prettier": "^3.10.1",
+    "vite": "^8.3.8",
+    "vite-plugin-vue-devtools": "^8.2.1",
     "vitest": "^5.1.0"
   }
 }

@@ -50,7 +50,7 @@ import HelloWorld from "./components/HelloWorld.vue"
       </nav>
 
       <el-menu :default-active="$route.path" router>
-        <el-sub-menu index="1">
+        <el-sub-menu index="/">
           <template #title>
             <span>Vue Case</span>
           </template>
@@ -112,7 +112,7 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>Teleport Case</span>
           </el-menu-item>
         </el-sub-menu>
-        <el-sub-menu index="2">
+        <el-sub-menu index="/User/Darren Luo">
           <template #title>
             <span>Dynamic Router Case</span>
           </template>
@@ -129,7 +129,7 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>DynamicRouterWithParams Case 4</span>
           </el-menu-item>
         </el-sub-menu>
-        <el-sub-menu index="3">
+        <el-sub-menu index="/User/lisi/posts/159753">
           <template #title>
             <span>Nested Router Case</span>
           </template>
@@ -140,7 +140,7 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>NestedRouterWithParams Case 2</span>
           </el-menu-item>
         </el-sub-menu>
-        <el-sub-menu index="4">
+        <el-sub-menu index="/main-page">
           <template #title>
             <span>Named View Case</span>
           </template>
@@ -148,7 +148,7 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>NamedView Case 1</span>
           </el-menu-item>
         </el-sub-menu>
-        <el-sub-menu index="5">
+        <el-sub-menu index="/home">
           <template #title>
             <span>Router Redirect Case</span>
           </template>
@@ -165,7 +165,7 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>RouterRedirect Case 4</span>
           </el-menu-item>
         </el-sub-menu>
-        <el-sub-menu index="6">
+        <el-sub-menu index="/book/id/159465/name/C语言编程入门?price=78.00">
           <template #title>
             <span>Router Alias Case</span>
           </template>
@@ -182,7 +182,7 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>RouterAlias Case 4</span>
           </el-menu-item>
         </el-sub-menu>
-        <el-sub-menu index="7">
+        <el-sub-menu index="/RouterProps/1001/Java/75.00">
           <template #title>
             <span>Router Props Case</span>
           </template>
@@ -202,7 +202,7 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>NamedViewRouterProps Case 1</span>
           </el-menu-item>
         </el-sub-menu>
-        <el-sub-menu index="8">
+        <el-sub-menu index="/login">
           <template #title>
             <span>Navigation Guards Case</span>
           </template>
@@ -225,7 +225,7 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>Order Delete</span>
           </el-menu-item>
         </el-sub-menu>
-        <el-sub-menu index="9">
+        <el-sub-menu index="/dataFetchCAPI/1">
           <template #title>
             <span>Data Fetch Case</span>
           </template>
@@ -246,6 +246,14 @@ import HelloWorld from "./components/HelloWorld.vue"
           </el-menu-item>
           <el-menu-item index="/dataFetchBeforeNavOAPI/6">
             <span>DataFetch Before Navigation Case 2</span>
+          </el-menu-item>
+        </el-sub-menu>
+        <el-sub-menu index="/parentOAPI">
+          <template #title>
+            <span>Composition API Navigation Guards Case</span>
+          </template>
+          <el-menu-item index="/parentOAPI">
+            <span>Parent Options API</span>
           </el-menu-item>
         </el-sub-menu>
       </el-menu>

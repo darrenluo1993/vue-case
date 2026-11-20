@@ -8,6 +8,8 @@ import OrderDetails from "@/views/NavigationGuards/OrderDetails.vue"
 import OrderEdit from "@/views/NavigationGuards/OrderEdit.vue"
 import OrderDelete from "@/views/NavigationGuards/OrderDelete.vue"
 
+import ParentOAPI from '@/views/CAPINavGuards/ParentOAPI.vue'
+
 export default [
   {
     path: "/login",
@@ -102,5 +104,10 @@ export default [
         },
       },
     ],
+  },
+  {
+    path: "/parentOAPI",
+    name: "ParentOAPI",
+    component: ParentOAPI,
   },
 ]
