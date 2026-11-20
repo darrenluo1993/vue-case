@@ -2,6 +2,7 @@ import DataFetchCAPI from "@/views/DataFetch/DataFetchCAPI.vue"
 import DataFetchCAPI1 from "@/views/DataFetch/DataFetchCAPI1.vue"
 import DataFetchOAPI from "@/views/DataFetch/DataFetchOAPI.vue"
 import DataFetchOAPI1 from "@/views/DataFetch/DataFetchOAPI1.vue"
+import DataFetchBeforeNavOAPI from "@/views/DataFetch/DataFetchBeforeNavOAPI.vue"
 
 export default [
   {
@@ -25,5 +26,10 @@ export default [
     name: "DataFetchOAPI1",
     props: true, // ← 关键：把 route.params 作为 props 传给组件
     component: DataFetchOAPI1,
+  },
+  {
+    path: "/dataFetchBeforeNavOAPI/:id",
+    name: "DataFetchBeforeNavOAPI",
+    component: DataFetchBeforeNavOAPI,
   },
 ]

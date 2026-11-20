@@ -241,6 +241,12 @@ import HelloWorld from "./components/HelloWorld.vue"
           <el-menu-item index="/dataFetchOAPI1/4">
             <span>DataFetch Case 4</span>
           </el-menu-item>
+          <el-menu-item index="/dataFetchBeforeNavOAPI/5">
+            <span>DataFetch Before Navigation Case 1</span>
+          </el-menu-item>
+          <el-menu-item index="/dataFetchBeforeNavOAPI/6">
+            <span>DataFetch Before Navigation Case 2</span>
+          </el-menu-item>
         </el-sub-menu>
       </el-menu>
     </div>
