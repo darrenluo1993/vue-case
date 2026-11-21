@@ -9,12 +9,18 @@ export default [
     path: "/dataFetchCAPI/:id",
     name: "DataFetchCAPI",
     component: DataFetchCAPI,
+    meta: {
+      transition: "slide-fade",
+    },
   },
   {
     path: "/dataFetchCAPI1/:id",
     name: "DataFetchCAPI1",
     props: true, // ← 关键：把 route.params 作为 props 传给组件
     component: DataFetchCAPI1,
+    meta: {
+      transition: "bounce",
+    },
   },
   {
     path: "/dataFetchOAPI/:id",
