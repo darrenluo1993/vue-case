@@ -1,7 +1,7 @@
 <script>
-import { ElMessage } from 'element-plus'
-import SubOAPI from '@/views/CAPINavGuards/SubOAPI.vue'
-import SubCAPI from '@/views/CAPINavGuards/SubCAPI.vue'
+import { ElMessage } from "element-plus"
+import SubOAPI from "@/views/CAPINavGuards/SubOAPI.vue"
+import SubCAPI from "@/views/CAPINavGuards/SubCAPI.vue"
 
 export default {
   name: "ParentOAPI",
@@ -10,7 +10,7 @@ export default {
     SubCAPI,
   },
   beforeRouteLeave(to, from) {
-    ElMessage.success('ParentOAPI beforeRouteLeave.')
+    ElMessage.success("ParentOAPI beforeRouteLeave.")
     return true
   },
 }

@@ -1,9 +1,9 @@
 <script setup>
-import { ElMessage } from 'element-plus'
-import { onBeforeRouteLeave } from 'vue-router'
+import { ElMessage } from "element-plus"
+import { onBeforeRouteLeave } from "vue-router"
 
 defineOptions({
-  name: 'SubCAPI'
+  name: "SubCAPI",
 })
 
 // 1.组件内守卫（旧式 Options API）：必须直接定义在路由组件（即配置在路由表里的那个组件）内部。
