@@ -264,6 +264,14 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>CustomRouterLink Case</span>
           </el-menu-item>
         </el-sub-menu>
+        <el-sub-menu index="/postsList">
+          <template #title>
+            <span>Scroll Behavior Case</span>
+          </template>
+          <el-menu-item index="/postsList">
+            <span>Posts List</span>
+          </el-menu-item>
+        </el-sub-menu>
       </el-menu>
     </div>
   </header>

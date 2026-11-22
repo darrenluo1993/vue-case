@@ -13,14 +13,33 @@ import RouterPropsRoutes from "@/router/modules/RouterProps.js"
 import NavigationGuards from "@/router/modules/NavigationGuards.js"
 import DataFetch from "@/router/modules/DataFetch.js"
 import UseLink from "@/router/modules/UseLink.js"
+import ScrollBehavior from "@/router/modules/ScrollBehavior.js"
 
 const router = createRouter({
   linkActiveClass: "active-class",
   linkExactActiveClass: "exact-active-class",
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes: [NotFound404Route, ...VueCaseRoutes, ...DynamicRouterRoutes, ...NamedViewRoutes, ...RouterRedirectRoutes, ...RouterAliasRoutes, ...RouterPropsRoutes, ...NavigationGuards, ...DataFetch, ...UseLink],
+  routes: [NotFound404Route, ...VueCaseRoutes, ...DynamicRouterRoutes, ...NamedViewRoutes, ...RouterRedirectRoutes, ...RouterAliasRoutes, ...RouterPropsRoutes, ...NavigationGuards, ...DataFetch, ...UseLink, ...ScrollBehavior],
   strict: true, // 默认情况下，所有路由是不区分大小写的，并且能匹配带有或不带有尾部斜线的路由。例如，路由 /users 将匹配 /users、/users/、甚至 /Users/。这种行为可以通过 strict 和 sensitive 选项来修改，它们既可以应用在整个全局路由上，又可以应用于当前路由上。
   sensitive: true, // 大小写敏感
+  scrollBehavior(to, from, savedPosition) {
+    // if (savedPosition) {
+    //   return savedPosition
+    // } else {
+    //   // 始终滚动到顶部
+    //   return { top: 0 }
+    // }
+    ElMessage.info("scrollBehavior called.")
+    return new Promise((resolve) => {
+      setTimeout(() => {
+        resolve({
+          el: "#postsList",
+          behavior: "smooth",
+          top: 100,
+        })
+      }, 1000)
+    })
+  },
 })
 
 router.beforeEach((to, from, next) => {
