@@ -19,7 +19,7 @@ onMounted(async () => {
 
 <template>
   <div id="postsList" class="container">
-    <h1>PostsList</h1>
+    <h1>Posts List</h1>
     <div v-if="loading">Loading...</div>
     <div v-else-if="error">加载失败：{{ error.message }}</div>
     <template v-else>
@@ -45,6 +45,5 @@ onMounted(async () => {
   border: 1px solid #ccc;
   border-radius: 5px;
   padding: 10px;
-  margin-top: 10px;
 }
 </style>

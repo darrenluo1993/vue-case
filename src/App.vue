@@ -271,6 +271,12 @@ import HelloWorld from "./components/HelloWorld.vue"
           <el-menu-item index="/postsList">
             <span>Posts List</span>
           </el-menu-item>
+          <el-menu-item index="/commentsList">
+            <span>Comments List</span>
+          </el-menu-item>
+          <el-menu-item index="/photosList">
+            <span>Photos List</span>
+          </el-menu-item>
         </el-sub-menu>
       </el-menu>
     </div>
