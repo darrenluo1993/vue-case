@@ -33,9 +33,9 @@ const router = createRouter({
     return new Promise((resolve) => {
       setTimeout(() => {
         resolve({
-          el: "#postsList",
-          behavior: "smooth",
-          top: 100,
+          /*el: "#postsList",
+          behavior: "smooth",*/
+          top: 10000,
         })
       }, 1000)
     })
