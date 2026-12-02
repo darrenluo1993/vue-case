@@ -261,7 +261,7 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>Use Link Case</span>
           </template>
           <el-menu-item index="/useLink">
-            <span>CustomRouterLink Case</span>
+            <span>UseLink Case</span>
           </el-menu-item>
         </el-sub-menu>
         <el-sub-menu index="/postsList">
@@ -276,6 +276,14 @@ import HelloWorld from "./components/HelloWorld.vue"
           </el-menu-item>
           <el-menu-item index="/photosList">
             <span>Photos List</span>
+          </el-menu-item>
+        </el-sub-menu>
+        <el-sub-menu index="/ExtendRouterLink">
+          <template #title>
+            <span>Extend Router Link</span>
+          </template>
+          <el-menu-item index="/ExtendRouterLink">
+            <span>ExtendRouterLink Case</span>
           </el-menu-item>
         </el-sub-menu>
       </el-menu>
