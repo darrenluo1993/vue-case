@@ -65,6 +65,13 @@ const gotoUserList = () => {
   gap: 14px;
 }
 
+.container > div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
 .container > div > span:first-child {
   font-weight: bold;
 }

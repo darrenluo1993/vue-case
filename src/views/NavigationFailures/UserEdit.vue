@@ -1,6 +1,6 @@
 <script setup>
 import { onMounted, ref } from "vue"
-import { onBeforeRouteLeave, useRouter } from "vue-router"
+import { isNavigationFailure, NavigationFailureType, onBeforeRouteLeave, useRouter } from "vue-router"
 import { getUser } from "@/apis/users.js"
 import { ElMessage, ElMessageBox } from "element-plus"
 
@@ -23,8 +23,16 @@ onMounted(async () => {
   user.value = await getUser(props.id)
 })
 
-const gotoUserList = () => {
-  router.push({ name: "UserList" })
+const gotoUserList = async () => {
+  let failure = await router.push({ name: "UserList" })
+  if (failure) {
+    ElMessage.error("Navigation aborted.")
+  } else {
+    ElMessage.success("Navigation successful.")
+  }
+  if (isNavigationFailure(failure, NavigationFailureType.aborted)) {
+    ElMessage.error("Navigation aborted. (isNavigationFailure(failure, NavigationFailureType.aborted))")
+  }
 }
 
 onBeforeRouteLeave(async (to, from) => {
@@ -50,8 +58,22 @@ onBeforeRouteLeave(async (to, from) => {
 <template>
   <div class="container">
     <h1>User Edit</h1>
-    <div><span>Name: </span><input v-model="user.name" /></div>
-    <div><span>Email: </span><input v-model="user.email" /></div>
+    <div>
+      <span>Name: </span>
+      <input v-model="user.name" />
+    </div>
+    <div>
+      <span>Email: </span>
+      <input v-model="user.email" />
+    </div>
+    <div>
+      <span>Phone: </span>
+      <input v-model="user.phone" />
+    </div>
+    <div>
+      <span>Website: </span>
+      <input v-model="user.website" />
+    </div>
     <button @click="gotoUserList">Goto User List</button>
   </div>
 </template>
@@ -62,5 +84,40 @@ onBeforeRouteLeave(async (to, from) => {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 14px;
+}
+
+.container > div {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.container > div > span:first-child {
+  font-weight: bold;
+}
+
+input {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid hsla(160, 100%, 37%, 0.5);
+}
+
+input:focus {
+  outline: none;
+  border-color: hsla(160, 100%, 37%, 1);
+  background-color: hsla(160, 100%, 37%, 0.05);
+}
+
+button {
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 5px 10px;
+  background-color: hsla(160, 100%, 37%, 1);
 }
 </style>
