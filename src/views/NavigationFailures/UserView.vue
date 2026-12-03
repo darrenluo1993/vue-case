@@ -49,7 +49,7 @@ const gotoUserList = () => {
     <div>
       <span>Website: </span>
       <span>
-        <a :href="user.website" target="_blank">{{ user.website }}</a>
+        <a :href="`https://${user.website}`" target="_blank">{{ user.website }}</a>
       </span>
     </div>
     <button @click="gotoUserList">Goto User List</button>

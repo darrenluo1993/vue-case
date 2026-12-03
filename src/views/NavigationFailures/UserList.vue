@@ -41,7 +41,7 @@ const editUser = (id) => {
           <td>{{ user.email }}</td>
           <td>{{ user.phone }}</td>
           <td>
-            <a :href="user.website" target="_blank">{{ user.website }}</a>
+            <a :href="`https://${user.website}`" target="_blank">{{ user.website }}</a>
           </td>
           <td>
             <a href="javascript:void(0)" @click="viewUser(user.id)">View</a>
