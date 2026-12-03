@@ -286,6 +286,14 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>ExtendRouterLink Case</span>
           </el-menu-item>
         </el-sub-menu>
+        <el-sub-menu index="/UserList">
+          <template #title>
+            <span>Navigation Failures Case</span>
+          </template>
+          <el-menu-item index="/UserList">
+            <span>User List</span>
+          </el-menu-item>
+        </el-sub-menu>
       </el-menu>
     </div>
   </header>
