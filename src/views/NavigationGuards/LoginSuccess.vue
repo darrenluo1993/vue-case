@@ -17,10 +17,31 @@ const logout = () => {
   <div class="container">
     <template v-if="userStore.isLoggedIn">
       <h1>LoginSuccess</h1>
-      <span>Username: {{ userInfo.username }}</span>
-      <span>Name: {{ userInfo.name }}</span>
-      <span>Gender: {{ userInfo.gender }}</span>
-      <span>Age: {{ userInfo.age }}</span>
+      <img :src="userInfo.image" alt="User Avatar" />
+      <div>
+        <span>Id: </span>
+        <span>{{ userInfo.id }}</span>
+      </div>
+      <div>
+        <span>Username: </span>
+        <span>{{ userInfo.username }}</span>
+      </div>
+      <div>
+        <span>First Name: </span>
+        <span>{{ userInfo.firstName }}</span>
+      </div>
+      <div>
+        <span>Last Name: </span>
+        <span>{{ userInfo.lastName }}</span>
+      </div>
+      <div>
+        <span>Gender: </span>
+        <span>{{ userInfo.gender }}</span>
+      </div>
+      <div>
+        <span>Email: </span>
+        <span>{{ userInfo.email }}</span>
+      </div>
       <button @click="logout">Logout</button>
     </template>
     <template v-else>
@@ -37,5 +58,17 @@ const logout = () => {
   align-items: center;
   justify-content: center;
   gap: 1rem;
+}
+
+.container > div {
+  width: 55%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container > div > span:nth-child(2) {
+  font-weight: bold;
 }
 </style>

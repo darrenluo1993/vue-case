@@ -12,11 +12,10 @@ const loginForm = ref({
   password: null,
 })
 
-const login = () => {
-  debugger
+const login = async () => {
   if (loginForm.value.username && loginForm.value.password) {
     hint.value = "Logging in..."
-    let result = userStore.login(loginForm.value)
+    let result = await userStore.login(loginForm.value)
     if (result === 1) {
       hint.value = "Login successful!"
       router.push({ name: "LoginSuccess" })
@@ -38,7 +37,8 @@ const login = () => {
       <div><span>Username: </span><input type="text" v-model="loginForm.username" /></div>
       <div><span>Password: </span><input type="password" v-model="loginForm.password" /></div>
       <div v-show="hint" class="hint">{{ hint }}</div>
-      <button type="submit" @click="login">Login</button>
+      <button type="submit">Login</button>
+      <!--<button type="button" @click="login">Login</button>-->
     </form>
   </div>
 </template>
