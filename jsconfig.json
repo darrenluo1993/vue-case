@@ -2,7 +2,10 @@
   "compilerOptions": {
     "paths": {
       "@/*": ["./src/*"]
-    }
+    },
+    "moduleResolution": "Bundler",
+    "types": ["vue-router/auto"]
   },
+  "include": ["src/**/*", "./typed-router.d.ts"],
   "exclude": ["node_modules", "dist"]
 }
