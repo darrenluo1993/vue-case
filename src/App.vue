@@ -294,6 +294,17 @@ import HelloWorld from "./components/HelloWorld.vue"
             <span>User List</span>
           </el-menu-item>
         </el-sub-menu>
+        <el-sub-menu index="/dynamicRouting">
+          <template #title>
+            <span>Dynamic Routing Case</span>
+          </template>
+          <el-menu-item index="/dynamicRouting">
+            <span>Dynamic Routing Lab</span>
+          </el-menu-item>
+          <el-menu-item index="/dynamicRouting/about">
+            <span>Param Route /about</span>
+          </el-menu-item>
+        </el-sub-menu>
       </el-menu>
     </div>
   </header>
