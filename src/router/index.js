@@ -49,6 +49,10 @@ const router = createRouter({
     //   // 始终滚动到顶部
     //   return { top: 0 }
     // }
+    let toPath = to.path
+    if (toPath !== "/postsList" && toPath !== "/commentsList" && toPath !== "/photosList") {
+      return
+    }
     ElMessage.info("scrollBehavior called.")
     return new Promise((resolve) => {
       setTimeout(() => {
