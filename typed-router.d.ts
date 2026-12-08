@@ -38,13 +38,6 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/posts': RouteRecordInfo<
-      '/posts',
-      '/posts',
-      Record<never, never>,
-      Record<never, never>,
-      | '/posts/'
-    >,
     '/posts/': RouteRecordInfo<
       '/posts/',
       '/posts',
@@ -52,9 +45,16 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/posts.details.[id]': RouteRecordInfo<
-      '/posts.details.[id]',
-      '/posts/details/:id',
+    '/posts/[id]': RouteRecordInfo<
+      '/posts/[id]',
+      '/posts/:id',
+      { id: ParamValue<true> },
+      { id: ParamValue<false> },
+      | never
+    >,
+    '/posts/comments.[id]': RouteRecordInfo<
+      '/posts/comments.[id]',
+      '/posts/comments/:id',
       { id: ParamValue<true> },
       { id: ParamValue<false> },
       | never
@@ -80,15 +80,6 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | never
     }
-    'src/pages/posts.vue': {
-      routes:
-        | '/posts'
-        | '/posts/'
-      views:
-        | 'default'
-      pathParamNames:
-        | never
-    }
     'src/pages/posts/index.vue': {
       routes:
         | '/posts/'
@@ -97,9 +88,17 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | never
     }
-    'src/pages/posts.details.[id].vue': {
+    'src/pages/posts/[id].vue': {
       routes:
-        | '/posts.details.[id]'
+        | '/posts/[id]'
+      views:
+        | never
+      pathParamNames:
+        | 'id'
+    }
+    'src/pages/posts/comments.[id].vue': {
+      routes:
+        | '/posts/comments.[id]'
       views:
         | never
       pathParamNames:

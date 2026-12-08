@@ -310,7 +310,10 @@ import HelloWorld from "./components/HelloWorld.vue"
   </header>
 
   <RouterView v-slot="{ Component, route }">
-    <transition :name="route.meta.transition || 'fade'" mode="out-in">
+    <keep-alive v-if="route.path.startsWith('/posts')">
+      <component :is="Component" :key="route.fullPath" />
+    </keep-alive>
+    <transition v-else :name="route.meta.transition || 'fade'" mode="out-in">
       <keep-alive>
         <component :is="Component" :key="route.fullPath" />
       </keep-alive>

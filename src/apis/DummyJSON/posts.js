@@ -29,3 +29,17 @@ export const listPosts = async () => {
     })
   return data
 }
+
+export const listPostComments = async (id) => {
+  let data = {}
+  await fetch(`${postsApi}/${id}/comments`)
+    .then((response) => response.json())
+    .then((json) => {
+      data = json
+      console.log(json)
+    })
+    .catch((error) => {
+      console.error("Error fetching post comments:", error)
+    })
+  return data
+}
