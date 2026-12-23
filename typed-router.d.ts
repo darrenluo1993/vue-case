@@ -52,9 +52,9 @@ declare module 'vue-router/auto-routes' {
       { id: ParamValue<false> },
       | never
     >,
-    '/posts/comments.[id]': RouteRecordInfo<
-      '/posts/comments.[id]',
-      '/posts/comments/:id',
+    '/posts/[id].comments': RouteRecordInfo<
+      '/posts/[id].comments',
+      '/posts/:id/comments',
       { id: ParamValue<true> },
       { id: ParamValue<false> },
       | never
@@ -96,9 +96,9 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | 'id'
     }
-    'src/pages/posts/comments.[id].vue': {
+    'src/pages/posts/[id].comments.vue': {
       routes:
-        | '/posts/comments.[id]'
+        | '/posts/[id].comments'
       views:
         | never
       pathParamNames:

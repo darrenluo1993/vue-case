@@ -30,7 +30,7 @@ fetchPosts()
           </div>
           <div class="post-operations">
             <RouterLink :to="`/posts/${post.id}`">View details</RouterLink>
-            <RouterLink :to="`/posts/comments/${post.id}`">View comments</RouterLink>
+            <RouterLink :to="`/posts/${post.id}/comments`">View comments</RouterLink>
           </div>
         </div>
       </li>

@@ -27,7 +27,7 @@ fetchPostComments()
 </script>
 
 <template>
-  <div>
+  <div class="container">
     <h1>Post Comments</h1>
     <ul class="post-comment-list">
       <li v-for="comment in postComments.comments" :key="comment.id" class="post-comment-info">
@@ -35,14 +35,19 @@ fetchPostComments()
         <div class="post-comment-stats">
           <span>Author: {{ comment.user.fullName }}({{ comment.user.username }})</span>
           <span>Likes: {{ comment.likes }}</span>
-          <RouterLink to="/posts">Back</RouterLink>
         </div>
       </li>
     </ul>
+    <RouterLink to="/posts" class="back-link">Back</RouterLink>
   </div>
 </template>
 
 <style scoped>
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
 .post-comment-list {
   display: flex;
   flex-direction: column;
@@ -50,7 +55,7 @@ fetchPostComments()
 }
 
 .post-comment-info {
-  border-bottom: 1px solid #cccccc;
+  border-bottom: 1px dashed #cccccc;
 }
 
 .post-comment-body {
@@ -63,5 +68,10 @@ fetchPostComments()
   align-items: center;
   justify-content: flex-end;
   gap: 0.5rem;
+}
+
+.back-link {
+  margin-top: 15px;
+  margin-left: auto;
 }
 </style>

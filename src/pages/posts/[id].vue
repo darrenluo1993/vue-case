@@ -36,6 +36,9 @@ fetchPost()
       <span>Views: {{ post.views }}</span>
       <span>Likes: {{ post.reactions.likes }}</span>
       <span>Dislikes: {{ post.reactions.dislikes }}</span>
+    </div>
+    <div class="post-operations">
+      <RouterLink :to="`/posts/${post.id}/comments`">View comments</RouterLink>
       <RouterLink to="/posts">Back</RouterLink>
     </div>
   </div>
@@ -46,7 +49,8 @@ fetchPost()
   text-align: justify;
 }
 
-.post-stats {
+.post-stats,
+.post-operations {
   display: flex;
   flex-direction: row;
   align-items: center;
