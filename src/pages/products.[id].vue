@@ -30,7 +30,7 @@ fetchProduct()
   <div class="product-info">
     <h1>Product Details</h1>
     <h2>{{ product.title }}</h2>
-    <img :src="product.thumbnail" alt="product.title" />
+    <img :src="product.thumbnail" :alt="product.title" />
     <p>{{ product.description }}</p>
     <p class="font-bold">${{ product.price }}</p>
     <div class="product-properties">

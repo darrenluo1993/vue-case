@@ -22,18 +22,20 @@ fetchProducts()
       <ul class="product-list">
         <li v-for="product in products.products" :key="product.id" class="product-info">
           <h2>{{ product.title }}</h2>
-          <img :src="product.thumbnail" alt="product.title" />
+          <img :src="product.thumbnail" :alt="product.title" />
           <p>{{ product.description }}</p>
           <p class="font-bold">${{ product.price }}</p>
           <div class="product-operations">
             <RouterLink :to="`/products/${product.id}`">View details</RouterLink>
-            <RouterLink :to="`/products/${product.id}/address`">View address</RouterLink>
-            <RouterLink :to="`/products/${product.id}/bank`">View bank</RouterLink>
-            <RouterLink :to="`/products/${product.id}/posts`">View posts</RouterLink>
+            <RouterLink :to="`/products/${product.id}/dimensions`">View dimensions</RouterLink>
+            <RouterLink :to="`/products/${product.id}/reviews`">View reviews</RouterLink>
+            <RouterLink :to="`/products/${product.id}/meta`">View meta</RouterLink>
           </div>
         </li>
       </ul>
-      <RouterView />
+      <RouterView name="dimensions" class="dimensions-view" />
+      <RouterView name="reviews" class="reviews-view" />
+      <RouterView class="default-view" />
     </div>
   </div>
 </template>
@@ -47,6 +49,7 @@ fetchProducts()
 }
 
 .product-list {
+  width: 50%;
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -73,5 +76,38 @@ fetchProducts()
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
+}
+
+.dimensions-view {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px dashed purple;
+}
+
+.reviews-view {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px dashed chocolate;
+}
+
+.default-view {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px dashed #cccccc;
 }
 </style>

@@ -71,6 +71,29 @@ declare module 'vue-router/auto-routes' {
       '/products',
       Record<never, never>,
       Record<never, never>,
+      | '/products/[id].dimensions'
+      | '/products/[id].meta'
+      | '/products/[id].reviews'
+    >,
+    '/products/[id].dimensions': RouteRecordInfo<
+      '/products/[id].dimensions',
+      '/products/:id/dimensions',
+      { id: ParamValue<true> },
+      { id: ParamValue<false> },
+      | never
+    >,
+    '/products/[id].meta': RouteRecordInfo<
+      '/products/[id].meta',
+      '/products/:id/meta',
+      { id: ParamValue<true> },
+      { id: ParamValue<false> },
+      | never
+    >,
+    '/products/[id].reviews': RouteRecordInfo<
+      '/products/[id].reviews',
+      '/products/:id/reviews',
+      { id: ParamValue<true> },
+      { id: ParamValue<false> },
       | never
     >,
     '/products.[id]': RouteRecordInfo<
@@ -165,10 +188,39 @@ declare module 'vue-router/auto-routes' {
     'src/pages/products.vue': {
       routes:
         | '/products'
+        | '/products/[id].dimensions'
+        | '/products/[id].meta'
+        | '/products/[id].reviews'
+      views:
+        | 'default'
+        | 'dimensions'
+        | 'reviews'
+      pathParamNames:
+        | never
+    }
+    'src/pages/products/[id].dimensions@dimensions.vue': {
+      routes:
+        | '/products/[id].dimensions'
       views:
         | never
       pathParamNames:
+        | 'id'
+    }
+    'src/pages/products/[id].meta.vue': {
+      routes:
+        | '/products/[id].meta'
+      views:
         | never
+      pathParamNames:
+        | 'id'
+    }
+    'src/pages/products/[id].reviews@reviews.vue': {
+      routes:
+        | '/products/[id].reviews'
+      views:
+        | never
+      pathParamNames:
+        | 'id'
     }
     'src/pages/products.[id].vue': {
       routes:
