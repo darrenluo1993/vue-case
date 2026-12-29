@@ -29,15 +29,15 @@ fetchProduct()
 <template>
   <div>
     <h1>Dimensions</h1>
-    <div>
+    <p>
       Width: <span class="font-bold">{{ product.dimensions?.width }} cm</span>
-    </div>
-    <div>
+    </p>
+    <p>
       Height: <span class="font-bold">{{ product.dimensions?.height }} cm</span>
-    </div>
-    <div>
+    </p>
+    <p>
       Depth: <span class="font-bold">{{ product.dimensions?.depth }} cm</span>
-    </div>
+    </p>
   </div>
 </template>
 

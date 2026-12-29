@@ -108,6 +108,6 @@ fetchProducts()
   gap: 0.5rem;
   padding: 10px;
   border-radius: 5px;
-  border: 1px dashed #cccccc;
+  border: 1px dashed #409eff;
 }
 </style>

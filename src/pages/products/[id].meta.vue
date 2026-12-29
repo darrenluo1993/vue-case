@@ -29,16 +29,16 @@ fetchProduct()
 <template>
   <div>
     <h1>Meta</h1>
-    <div>
+    <p>
       Created At: <span class="font-bold">{{ product.meta?.createdAt }}</span>
-    </div>
-    <div>
+    </p>
+    <p>
       Updated At: <span class="font-bold">{{ product.meta?.updatedAt }}</span>
-    </div>
-    <div>
+    </p>
+    <p>
       Barcode: <span class="font-bold">{{ product.meta?.barcode }}</span>
-    </div>
-    <img :src="product.meta?.qrCode" :alt="product.meta?.qrCode" />
+    </p>
+    <p>QR Code: <img :src="product.meta?.qrCode" :alt="product.meta?.qrCode" /></p>
   </div>
 </template>
 
