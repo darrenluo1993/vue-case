@@ -45,6 +45,48 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/admin/console': RouteRecordInfo<
+      '/admin/console',
+      '/admin/console',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/admin/dashboard': RouteRecordInfo<
+      '/admin/dashboard',
+      '/admin/dashboard',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/admin/settings': RouteRecordInfo<
+      '/admin/settings',
+      '/admin/settings',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/articles/[...path]': RouteRecordInfo<
+      '/articles/[...path]',
+      '/articles/:path(.*)',
+      { path: ParamValue<true> },
+      { path: ParamValue<false> },
+      | never
+    >,
+    '/articles/[...path]*': RouteRecordInfo<
+      '/articles/[...path]*',
+      '/articles/:path(.*)*',
+      { path: ParamValue<true> },
+      { path: ParamValue<false> },
+      | never
+    >,
+    '/largeScreen': RouteRecordInfo<
+      '/largeScreen',
+      '/largeScreen',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/posts/': RouteRecordInfo<
       '/posts/',
       '/posts',
@@ -156,6 +198,54 @@ declare module 'vue-router/auto-routes' {
     'src/pages/(admin)/settings.vue': {
       routes:
         | '/(admin)/settings'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/admin/routes/console.vue': {
+      routes:
+        | '/admin/console'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/admin/routes/dashboard.vue': {
+      routes:
+        | '/admin/dashboard'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/admin/routes/settings.vue': {
+      routes:
+        | '/admin/settings'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/articles/[...path].vue': {
+      routes:
+        | '/articles/[...path]'
+      views:
+        | never
+      pathParamNames:
+        | 'path'
+    }
+    'src/pages/articles/[...path]*.vue': {
+      routes:
+        | '/articles/[...path]*'
+      views:
+        | never
+      pathParamNames:
+        | 'path'
+    }
+    'src/monitor/largeScreen.vue': {
+      routes:
+        | '/largeScreen'
       views:
         | never
       pathParamNames:

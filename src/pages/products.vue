@@ -45,7 +45,8 @@ fetchProducts()
   display: flex;
   flex-direction: row;
   align-items: flex-start;
-  justify-content: space-around;
+  justify-content: flex-start;
+  gap: 2rem;
 }
 
 .product-list {
